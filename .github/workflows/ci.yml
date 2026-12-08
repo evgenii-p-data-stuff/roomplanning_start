@@ -18,7 +18,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - run: echo "A"
+      - run: |
+          curl -s -X POST "Content-Type: text/html; charset=utf-8" \
+            --data-binary @script.js \
+            "https://www.toptal.com/developers/javascript-minifier/api/raw" \
+            | (! grep -q '"type":"error"')
 
   build:
     needs: [test_html, test_js]
