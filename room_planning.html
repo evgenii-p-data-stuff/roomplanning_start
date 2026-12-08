@@ -30,12 +30,12 @@
         </ul>
       </div>
     </nav>
-    <div class="tab" id="input" > 
+    <div class="tab" id="input">
       <h1>Eingabe</h1>
       <input type="file" onchange="handleFiles(this.files)">
     </div>
     <div class="tab" style="display:none;" id="planning">
-      <div class="container-fluid">      
+      <div class="container-fluid">
         <div class="row">
           <div class="col-lg">
             <div class="events dropTarget"></div>
@@ -44,17 +44,15 @@
         </div>
       </div>
     </div>
-    <div class="tab" id="output" style="display:none;"> 
+    <div class="tab" id="output" style="display:none;">
       <h1>Ausgabe</h1>
       <a href="#" onclick="downloadConfig();">Download</a>
     </div>
-
 
     <div style="display:none;">
       <div id="copyableRoom">
         <div class="roomName"></div>
         <div class="accordion"></div>
-        </div>
       </div>
       <div id="copyableCard" class="card">
         <div class="card-header weekday" id="headingRoom1">
@@ -66,7 +64,7 @@
         </div>
         <div id="collapseRoom1" class="collapse show" role="region" aria-labelledby="headingRoom1" data-parent="#accordion">
           <div class="card-body">
-            <div class="container timeSlotContainer">      
+            <div class="container timeSlotContainer">
             </div>
           </div>
         </div>
@@ -75,11 +73,12 @@
         <div class="col-4"><div class="timeslotName"></div>:00</div>
         <div class="col-8"><div class="eventSlot dropTarget"></div></div>
       </div>
-      <div id="copyableEvent" class="event-portlet" >
+      <div id="copyableEvent" class="event-portlet">
         <div class="event-portlet-header">Veranstaltung 1</div>
         <div class="event-portlet-content">Blubb 1</div>
       </div>
     </div>
+
     <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.3.1/jquery.min.js" integrity="sha256-FgpCb/KJQlLNfOu91ta32o/NMZxltwRo8QtmkMRdAu8=" crossorigin="anonymous"></script>
     <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
     <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
