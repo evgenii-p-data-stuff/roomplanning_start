@@ -7,7 +7,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - run: echo "A"
+      - run: | 
+          curl -f -s \ 
+             -H "Content-Type: text/html; charset=utf-8" \
+             -H "User-Agent: GitHub-Actions-CI" \
+             --data-binary @room_planning.html \ 
+             https://validator.w3.org/nu/?out=json
+          
 
   test_js:
     runs-on: ubuntu-latest
