@@ -32,7 +32,7 @@
     </nav>
     <div class="tab" id="input" > 
       <h1>Eingabe</h1>
-      <input type="file" id="input" onchange="handleFiles(this.files)">
+      <input type="file" onchange="handleFiles(this.files)">
     </div>
     <div class="tab" style="display:none;" id="planning">
       <div class="container-fluid">      
@@ -52,15 +52,15 @@
 
     <div style="display:none;">
       <div id="copyableRoom">
-        <h2><div class="roomName"/></h2>
-        <div class="accordion">
+        <div class="roomName"></div>
+        <div class="accordion"></div>
         </div>
       </div>
       <div id="copyableCard" class="card">
         <div class="card-header weekday" id="headingRoom1">
           <h3 class="mb-0">
             <button class="collapseButton btn btn-link" data-toggle="collapse" data-target="#collapseRoom1" aria-expanded="true" aria-controls="collapseRoom1">
-              <div class="weekdayName"/>
+              
             </button>
           </h3>
         </div>
