@@ -28,8 +28,21 @@ jobs:
     needs: [test_html, test_js]
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v7
-      - run: echo "A"
+      - uses: actions/upload-artifact@v7
+      - run:  |
+          mkdir build
+          cp room_planning.html build/
+          curl -sf -X POST --data-urlencode 'input@script.js' \
+            https://www.toptal.com/developers/javascript-minifier/api/raw > build/script.js
+          cp base.css build/
+          mkdir build/test_data
+          cp test.json build/test_data
+      - name: Upload build artifact
+        uses: actions/upload-artifact@v7
+        with:
+          name: build
+          path: build
+          retention-days: 7
 
   deploy:
     needs: build
